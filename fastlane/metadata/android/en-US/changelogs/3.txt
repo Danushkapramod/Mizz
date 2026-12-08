@@ -1,0 +1,7 @@
+Mizz v2.0.0:
+- Keyless Explore tab for YouTube Music & Spotify discovery (zero API keys/logins)
+- Stream shortcut in Explore top bar with YouTube & Spotify URL support
+- Playlists search, source filter chips, persisted sort, and refresh/download-all
+- 7 Reverb Room presets, Track Tag & Cover Editor, Library sort/filter
+- Pure OLED Support / Donate section in Settings (zero proprietary SDKs)
+- F-Droid & IzzyOnDroid reproducible APK packaging (stripped dependency metadata + R8)

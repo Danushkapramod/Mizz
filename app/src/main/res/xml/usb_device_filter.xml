@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- USB Audio Class (UAC1 / UAC2) devices: USB_CLASS_AUDIO = 1 -->
+    <usb-device class="1" />
+</resources>

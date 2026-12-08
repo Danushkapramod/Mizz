@@ -1,0 +1,15 @@
+Mizz is a free, open-source, Pure OLED Black (#000000) audiophile music player for Android with a native C++20 64-bit DSP engine, local high-resolution library management, and optional keyless music discovery.
+
+Features:
+- Pure OLED Black interface with disciplined surface elevation, hairline dividers, and tabular monospace readouts
+- Native C++20 audio engine (:native-engine) with 64-bit double-precision floating-point DSP pipeline
+- 10-band Parametric EQ, AudioMod effects (Slowed + Reverb with 7 room acoustics, Nightcore, Pitch/Speed), BS2B Crossfeed, ReplayGain, Lookahead Peak Limiter, and TPDF Dithering
+- IEM & headphone hearing protection with safe startup volume limits and click/pop ramp control
+- Local audio library supporting FLAC, WAV, ALAC, DSD, MP3, AAC, Opus, embedded cover art, CUE sheets, tag/cover editing, and custom playlists with drag-to-reorder
+- Optional keyless Explore & Stream (YouTube Music & Spotify metadata discovery, streaming, playlist sync, and local audio downloads) requiring zero API keys and zero accounts
+- Strict Offline Mode (Zero Network) to disable all outbound network requests and run 100% locally
+- Zero ads, zero analytics, zero trackers, and zero proprietary Google Play Services or Firebase SDKs
+
+Privacy & Anti-Feature Transparency:
+- When Strict Offline Mode is off, the optional Explore and Stream features communicate with third-party services (YouTube Music and Spotify public web endpoints) to fetch catalog metadata and audio streams.
+- All user preferences, library metadata, and playlists stay strictly on your device.

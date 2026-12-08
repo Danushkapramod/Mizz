@@ -1,0 +1,32 @@
+# Gradle & Kotlin build caches
+.gradle/
+.kotlin/
+build/
+*/build/
+.cxx/
+*/.cxx/
+
+# Local IDE & machine-specific files
+.idea/
+*.iml
+local.properties
+.DS_Store
+Thumbs.db
+
+# Release signing secrets (NEVER commit these)
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+
+# Build outputs & packaged binaries
+*.apk
+*.aab
+*.ap_
+*.dex
+*.sha256
+
+# Unrelated local workspace directories
+netpulse-pro/
