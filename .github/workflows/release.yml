@@ -30,12 +30,15 @@ jobs:
           java-version: "21"
           cache: gradle
 
-      - name: Set up Android SDK & NDK
-        uses: android-actions/setup-android@v3
-
-      - name: Install NDK 27.2.12479018 & CMake 3.22.1
+      - name: Install Android SDK 35, NDK 27.2.12479018 & CMake 3.22.1
         run: |
-          sdkmanager --install "ndk;27.2.12479018" "cmake;3.22.1"
+          SDKMANAGER="${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager"
+          yes | "${SDKMANAGER}" --licenses > /dev/null || true
+          "${SDKMANAGER}" --install \
+            "platforms;android-35" \
+            "build-tools;35.0.0" \
+            "ndk;27.2.12479018" \
+            "cmake;3.22.1"
 
       - name: Make Gradle wrapper executable
         run: chmod +x ./gradlew
