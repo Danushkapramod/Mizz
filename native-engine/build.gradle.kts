@@ -15,9 +15,18 @@ val sdkDirPath: String? = localProps.getProperty("sdk.dir")
 val ndkVersionTarget = "27.2.12479018"
 val cmakeVersionTarget = "3.22.1"
 
-val isNdkReady = sdkDirPath != null &&
-    file("$sdkDirPath/ndk/$ndkVersionTarget/source.properties").exists() &&
+val hasSdkNdk = sdkDirPath != null &&
+    file("$sdkDirPath/ndk/$ndkVersionTarget/source.properties").exists()
+val explicitNdkDir: String? = localProps.getProperty("ndk.dir")
+    ?: System.getenv("ANDROID_NDK_HOME")
+    ?: System.getenv("ANDROID_NDK_ROOT")
+val hasExplicitNdk = explicitNdkDir != null &&
+    file("$explicitNdkDir/source.properties").exists()
+val hasSdkCmake = sdkDirPath != null &&
     file("$sdkDirPath/cmake/$cmakeVersionTarget").exists()
+val hasSystemCmake = file("/usr/bin/cmake").exists()
+
+val isNdkReady = (hasSdkNdk || hasExplicitNdk) && (hasSdkCmake || hasSystemCmake)
 
 android {
     namespace = "com.mizz.player.nativeengine"
@@ -40,11 +49,15 @@ android {
     }
 
     if (isNdkReady) {
-        ndkVersion = ndkVersionTarget
+        if (hasSdkNdk) {
+            ndkVersion = ndkVersionTarget
+        }
         externalNativeBuild {
             cmake {
                 path = file("src/main/cpp/CMakeLists.txt")
-                version = cmakeVersionTarget
+                if (hasSdkCmake) {
+                    version = cmakeVersionTarget
+                }
             }
         }
     } else {
