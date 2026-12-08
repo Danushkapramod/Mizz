@@ -65,7 +65,7 @@ import kotlinx.coroutines.delay
  */
 object MizzSupportConfig {
     // Public GitHub repository for source verification, bug reports & releases
-    const val GITHUB_REPO_URL = "https://github.com/Danushkapramod/mizz"
+    const val GITHUB_REPO_URL = "https://github.com/Danushkapramod/Mizz"
 
     // GitHub Sponsors (officially supports Sri Lanka via Stripe Connect Express, 0% platform fee)
     const val GITHUB_SPONSORS_URL = "https://github.com/sponsors/Danushkapramod"
