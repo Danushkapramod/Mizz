@@ -42,6 +42,23 @@
 
 ---
 
+## Screenshots
+
+<div align="center">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" alt="Now Playing" width="18%" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" alt="Audio Signal Path" width="18%" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" alt="Library" width="18%" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" alt="Parametric EQ" width="18%" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/5.png" alt="AudioMod" width="18%" />
+</div>
+<br/>
+<div align="center">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/6.png" alt="Playlists" width="18%" />
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/7.png" alt="Settings" width="18%" />
+</div>
+
+---
+
 ## Features
 
 ### Native C++20 Audio & 64-Bit DSP Engine
